@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Bali – moje wymarzone wakacje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav>
+        <a href="#" onclick="showSection('home')">Strona główna</a>
+        <a href="#" onclick="showSection('gallery')">Galeria</a>
+        <a href="#" onclick="showSection('info')">Informacje + quiz</a>
+    </nav>
+
+    
+    <div id="home" class="section">
+        <h1>Bali – moje wymarzone miejsce na wakacje</h1>
+
+        <p class="opis">
+            Bali to indonezyjska wyspa znana z pięknych plaż, świątyń i tropikalnej przyrody.
+            Znajduje się w Azji Południowo-Wschodniej i przyciąga turystów z całego świata.
+        </p>
+
+        
+        <div class="slider">
+            <img id="sliderImage" src="bali.jpg" alt="Bali">
+
+            <div class="buttons">
+                <button onclick="prevSlide()">◀</button>
+                <button onclick="nextSlide()">▶</button>
+            </div>
+        </div>
+    </div>
+
+   
+    <div id="gallery" class="section" style="display:none;">
+        <h1>Galeria</h1>
+
+        <div class="gallery">
+            <img src="bali.jpg">
+            <img src="bali2.jpg">
+            <img src="bali3.jpg">
+            <img src="bali4.jpg">
+            <img src="bali5.jpg">
+            <img src="bali6.jpg">
+            <img src="bali7.jpg">
+            <img src="bali8.jpg">
+            <img src="bali9.jpg">
+            <img src="bali10.jpg">
+        </div>
+    </div>
+
+     
+    <div id="info" class="section" style="display:none;">
+        <h1>Ciekawostki o Bali</h1>
+
+        <p id="fact">Kliknij przycisk aby zobaczyć ciekawostkę.</p>
+        <button onclick="showFact()">Pokaż ciekawostkę</button>
+
+        <hr>
+
+        <h2>Quiz</h2>
+
+        <p>1. W jakim kraju leży Bali?</p>
+        <input type="radio" name="q1" value="0"> Tajlandia<br>
+        <input type="radio" name="q1" value="1"> Indonezja<br>
+        <input type="radio" name="q1" value="0"> Filipiny<br>
+
+        <p>2. Co jest charakterystyczne dla Bali?</p>
+        <input type="radio" name="q2" value="1"> Tarasy ryżowe<br>
+        <input type="radio" name="q2" value="0"> Lodowce<br>
+        <input type="radio" name="q2" value="0"> Pustynia<br>
+
+        <p>3. Bali nazywane jest:</p>
+        <input type="radio" name="q3" value="1"> Wyspą Bogów<br>
+        <input type="radio" name="q3" value="0"> Wyspą Lodu<br>
+        <input type="radio" name="q3" value="0"> Wyspą Wulkanów<br><br>
+
+        <button onclick="checkQuiz()">Sprawdź wynik</button>
+
+        <p id="result"></p>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
